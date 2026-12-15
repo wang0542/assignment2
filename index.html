@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王国娟 · 个人网站</title>
+<meta name="description" content="王国娟的个人网站 —— 关于我、照片墙、随笔与作品。">
+<link rel="preconnect" href="https://fonts.googleapis.cn">
+<link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin>
+<link href="https://fonts.googleapis.cn/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<header class="site-header">
+  <div class="brand">
+    <svg viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="17" cy="17" r="15" fill="#FFE7EF"/>
+      <path d="M17 8.5l2.2 6.1 6.1 2.2-6.1 2.2-2.2 6.5-2.2-6.5-6.1-2.2 6.1-2.2z" fill="#FF8FB2"/>
+    </svg>
+    <span class="brand-name">王国娟</span>
+  </div>
+  <nav class="nav">
+    <a href="#about" data-page="about" class="active">关于我</a>
+    <a href="#photos" data-page="photos">照片墙</a>
+    <a href="#essays" data-page="essays">随笔</a>
+    <a href="#works" data-page="works">作品</a>
+  </nav>
+</header>
+
+<!-- 关于我 -->
+<section class="page active" id="page-about">
+  <div class="hero">
+    <div class="hero-text">
+      <span class="chip">关于我 · ABOUT ME</span>
+      <h1 class="hero-title">你好，我是王国娟</h1>
+      <p class="hero-subtitle">一个正在攒经验的人</p>
+      <p class="hero-intro">西北大学新媒体专业在读。喜欢用文字记录生活，也喜欢拍照，用镜头留下那些不想忘记的瞬间。</p>
+    </div>
+    <div class="avatar">
+      <span class="avatar-emoji">🐱</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="card-title">基本信息</h2>
+    <div class="facts">
+      <div class="fact"><span class="fact-label">专业</span><span class="fact-value">新媒体（在读）</span></div>
+      <div class="fact"><span class="fact-label">学校</span><span class="fact-value">西北大学</span></div>
+      <div class="fact"><span class="fact-label">所在地</span><span class="fact-value">陕西西安</span></div>
+      <div class="fact"><span class="fact-label">联系方式</span><span class="fact-value">1780206775@qq.com</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="card-title">喜欢的事</h2>
+    <div class="tags">
+      <span class="tag">📷 摄影</span>
+      <span class="tag">✍️ 写作</span>
+      <span class="tag">🐱 猫</span>
+      <span class="tag">📚 读书</span>
+    </div>
+  </div>
+</section>
+
+<!-- 照片墙 -->
+<section class="page" id="page-photos">
+  <div class="section-head">
+    <span class="chip">照片墙 · PHOTOS</span>
+    <h2>生活的切片</h2>
+    <p>一些随手拍下的瞬间。</p>
+  </div>
+  <div class="photo-grid">
+    <figure class="photo-card">
+      <img src="assets/cat.jpg" alt="我家的小猫">
+      <figcaption>我家主子查岗中</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <img src="assets/photography.jpg" alt="拿着相机拍摄">
+      <figcaption>举起相机的那一刻</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 随笔 -->
+<section class="page" id="page-essays">
+  <div class="section-head">
+    <span class="chip">随笔 · ESSAYS</span>
+    <h2>随便写写</h2>
+    <p>记录一些细碎的日常和心情。</p>
+  </div>
+  <div class="essay-list">
+    <article class="essay-card">
+      <h3>图书馆的下午</h3>
+      <time>2026 · 秋</time>
+      <p>午后去图书馆，我习惯坐在靠窗的那一排。阳光从玻璃外斜斜地照进来，落在摊开的书页上，像给字镀了一层薄薄的暖色。周围很安静，偶尔有翻页声、笔尖划过纸面的沙沙声。时间过得很慢，也过得刚刚好。</p>
+    </article>
+    <article class="essay-card">
+      <h3>从宿舍到教学楼的那条路</h3>
+      <time>2026 · 秋</time>
+      <p>每天从宿舍去教学楼，会经过一排梧桐。早晨的风有点凉，叶子落下来，被路过的自行车带起来，又轻轻落回地上。这条路我走了很多遍，说不上哪里特别，但就是让人觉得踏实。</p>
+    </article>
+  </div>
+</section>
+
+<!-- 作品 -->
+<section class="page" id="page-works">
+  <div class="section-head">
+    <span class="chip">作品 · WORKS</span>
+    <h2>做过的事</h2>
+    <p>一些记录和练习。</p>
+  </div>
+  <div class="work-list">
+    <article class="work-card">
+      <h3>个人网站</h3>
+      <p>这个你正在看的网站，就是我用 HTML / CSS / JavaScript 从零搭起来的。</p>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+    </article>
+    <article class="work-card">
+      <h3>视频内容分析</h3>
+      <p>对 B 站、抖音等平台的视频做结构化拆解：呈现风格、知识单元、互动数据。</p>
+      <div class="tags"><span class="tag">内容分析</span><span class="tag">新媒体</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="footer-name">王国娟</div>
+  <div class="footer-desc">新媒体专业在读 · 用镜头和文字记录生活</div>
+  <div class="footer-copy">© 2026 王国娟 · 个人网站</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
